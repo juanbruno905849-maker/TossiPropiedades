@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Tossi Propiedades. Administración, compra, venta y tasaciones en Almagro, Buenos Aires.">
+<meta name="google-site-verification" content="VGHuH5_LiNQG3PZTkTiYx_J8q_rx3Fwnx8t4xLHG5CA" />
+<title>Tossi Propiedades | Almagro</title>
+<style>
+:root{--ink:#292929;--muted:#777;--paper:#f7f7f7;--white:#fff;--line:#dedede;--accent:#e46d4f;--dark:#171717}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--paper);color:var(--ink);font-family:Arial,Helvetica,sans-serif}a{color:inherit;text-decoration:none}.wrap{width:min(1160px,calc(100% - 48px));margin:auto}
+header{height:92px;display:flex;align-items:center;border-bottom:1px solid var(--line);background:#080808}.nav{display:flex;align-items:center;justify-content:space-between}.brand{display:flex;align-items:center;gap:12px}.brand img{display:block;width:205px;height:auto}.brand-name{font-family:Georgia,serif;font-size:20px;letter-spacing:.06em}.brand-sub{font-size:9px;letter-spacing:.24em;color:var(--muted);margin-top:4px}.links{display:flex;gap:30px;font-size:12px;color:#eee}.links a:hover{color:var(--accent)}.menu{display:none}
+.hero{min-height:570px;display:flex;align-items:center;position:relative;overflow:hidden;border-bottom:1px solid var(--line)}.hero:after{content:"";position:absolute;right:-70px;top:60px;width:43%;height:390px;border:1px solid #d9d9d0;transform:rotate(8deg);pointer-events:none}.hero-inner{position:relative;z-index:1;padding:90px 0 100px;max-width:790px}.eyebrow{font-size:10px;letter-spacing:.25em;text-transform:uppercase;color:var(--accent);margin-bottom:28px}.hero h1{font-family:Georgia,'Times New Roman',serif;font-size:clamp(48px,7.5vw,92px);font-weight:400;line-height:.98;letter-spacing:-.045em;margin:0 0 28px}.hero h1 em{font-weight:400;color:var(--accent)}.hero p{font-size:15px;line-height:1.8;color:#66695f;max-width:490px;margin:0 0 34px}.actions{display:flex;gap:12px;flex-wrap:wrap}.btn{display:inline-flex;align-items:center;justify-content:center;padding:15px 22px;font-size:11px;letter-spacing:.08em;text-transform:uppercase;border:1px solid var(--dark);transition:.2s}.btn.primary{background:var(--dark);color:white}.btn:hover{transform:translateY(-2px)}.hero-note{position:absolute;right:0;bottom:52px;font-family:Georgia,serif;font-size:14px;color:#85887e;writing-mode:vertical-rl;letter-spacing:.08em}
+.section{padding:92px 0}.section-head{display:flex;justify-content:space-between;align-items:end;gap:30px;margin-bottom:42px}.kicker{font-size:10px;letter-spacing:.22em;color:var(--accent);text-transform:uppercase;margin-bottom:14px}.section h2{font-family:Georgia,serif;font-size:clamp(34px,4vw,52px);font-weight:400;letter-spacing:-.035em;margin:0}.intro{max-width:370px;color:var(--muted);font-size:13px;line-height:1.8}
+.services{display:grid;grid-template-columns:repeat(3,1fr);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}.service{padding:32px 28px 34px 0}.service+.service{border-left:1px solid var(--line);padding-left:28px}.number{font-family:Georgia,serif;color:var(--accent);font-size:14px}.service h3{font-family:Georgia,serif;font-size:25px;font-weight:400;margin:24px 0 12px}.service p{font-size:13px;line-height:1.8;color:var(--muted);max-width:290px;margin:0}
+.about{background:#ecece5}.about-grid{display:grid;grid-template-columns:1fr 1fr;gap:80px;align-items:center}.about-mark{min-height:300px;border:1px solid #cfd1c7;display:flex;align-items:center;justify-content:center;text-align:center;padding:30px}.about-mark span{font-family:Georgia,serif;font-size:clamp(42px,6vw,72px);line-height:1.05;letter-spacing:-.05em}.about-mark small{display:block;font:10px Arial;letter-spacing:.28em;color:#7b8174;margin-top:20px}.about-copy p{font-size:14px;line-height:1.9;color:#66695f;max-width:470px}.about-copy .btn{margin-top:16px}
+.contact{background:var(--dark);color:white}.contact .kicker{color:var(--accent)}.contact .section-head{align-items:start}.contact .intro{color:#c4c8be}.contact-row{display:flex;justify-content:space-between;align-items:center;gap:30px;padding-top:34px;border-top:1px solid #596057}.contact-details{display:flex;gap:50px;flex-wrap:wrap}.contact-details div{font-size:12px;color:#c4c8be;line-height:1.8}.contact-details strong{display:block;color:white;font-weight:400;font-size:14px;margin-bottom:5px}.contact .btn{border-color:#d7dbd1;color:white}.contact .btn.primary{background:#f7f6f2;color:var(--dark);border-color:#f7f6f2}
+footer{padding:25px 0;color:#888b82;font-size:10px;letter-spacing:.08em}.footer-row{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
+@media(max-width:700px){.wrap{width:min(100% - 36px,1160px)}header{height:72px}.brand img{width:165px}.links{display:none}.menu{display:block;font-size:11px;letter-spacing:.1em}.hero{min-height:520px}.hero-inner{padding:80px 0}.hero:after{width:55%;right:-100px;top:100px;height:300px}.hero-note{display:none}.section{padding:68px 0}.section-head{display:block}.intro{margin-top:18px}.services{grid-template-columns:1fr}.service,.service+.service{padding:25px 0;border-left:0;border-bottom:1px solid var(--line)}.service:last-child{border-bottom:0}.service h3{margin:12px 0}.about-grid{grid-template-columns:1fr;gap:34px}.about-mark{min-height:220px}.contact-row{display:block}.contact-details{gap:24px;margin-bottom:28px}}
+</style>
+</head>
+<body>
+<header><div class="wrap nav">
+  <a class="brand" href="#inicio" aria-label="Tossi Propiedades, inicio"><img src="logo-tossi.webp" alt="Tossi Propiedades"></a>
+  <nav class="links"><a href="#servicios">Servicios</a><a href="#nosotros">Nosotros</a><a href="#contacto">Contacto</a></nav>
+  <a class="menu" href="#contacto" style="color:#fff">CONTACTO ↗</a>
+</div></header>
+<main>
+<section class="hero" id="inicio"><div class="wrap"><div class="hero-inner">
+  <div class="eyebrow">Inmobiliaria · Almagro · Buenos Aires</div>
+  <h1>Tu próximo paso,<br><em>bien acompañado.</em></h1>
+  <p>Experiencia y atención cercana para administrar, comprar, vender y tasar propiedades. Estamos en Almagro, para acompañarte en cada decisión.</p>
+  <div class="actions"><a class="btn primary" href="#contacto">Hablemos</a><a class="btn" href="#servicios">Conocé nuestros servicios</a></div>
+</div><div class="hero-note">Cercanía · Confianza · Experiencia</div></div></section>
+<section class="section" id="servicios"><div class="wrap">
+  <div class="section-head"><div><div class="kicker">Qué hacemos</div><h2>Soluciones inmobiliarias<br>con atención personal.</h2></div><p class="intro">Te acompañamos con claridad y compromiso, tanto si buscás una propiedad como si necesitás confiar la gestión de la tuya.</p></div>
+  <div class="services">
+    <article class="service"><div class="number">01 /</div><h3>Administración</h3><p>Gestionamos tu propiedad y acompañamos cada etapa de la relación locativa con responsabilidad y seguimiento.</p></article>
+    <article class="service"><div class="number">02 /</div><h3>Compra y venta</h3><p>Te ayudamos a encontrar oportunidades y a llevar adelante cada operación con información clara.</p></article>
+    <article class="service"><div class="number">03 /</div><h3>Tasaciones</h3><p>Evaluamos tu inmueble con criterio profesional y conocimiento del mercado de la zona.</p></article>
+  </div>
+</div></section>
+<section class="section about" id="nosotros"><div class="wrap about-grid">
+  <div class="about-mark" style="background:#080808;border-color:#080808"><img src="logo-tossi.webp" alt="Tossi Propiedades" style="width:min(100%,420px);height:auto"></div>
+  <div class="about-copy"><div class="kicker">La inmobiliaria</div><h2>Conocemos el barrio.<br>Nos importa cada historia.</h2><p>Somos una inmobiliaria con presencia en Almagro. Trabajamos para brindar un servicio profesional, directo y cercano, entendiendo que detrás de cada propiedad hay decisiones importantes.</p><p>Queremos que tengas información clara y alguien de confianza a quien consultar.</p><a class="btn" href="#contacto">Contactanos</a></div>
+</div></section>
+<section class="section contact" id="contacto"><div class="wrap">
+  <div class="section-head"><div><div class="kicker">Estamos para ayudarte</div><h2>Hablemos de tu<br>próxima propiedad.</h2></div><p class="intro">Escribinos para consultar por una propiedad, solicitar una tasación o conocer nuestros servicios.</p></div>
+  <div class="contact-row"><div class="contact-details">
+    <div><strong>Ubicación</strong>Almagro, Buenos Aires<br>A una cuadra del Hospital Italiano</div>
+    <div><strong>Servicios</strong>Administración · Compra y venta<br>Tasaciones</div>
+    <div><strong>Matrícula</strong>CPI 6818</div>
+  </div><a class="btn primary" href="https://wa.me/541159727725" target="_blank" rel="noopener">WhatsApp ↗</a></div>
+</div></section>
+<section class="section" style="padding:35px 0;text-align:center;background:#fff"><div class="wrap"><div style="color:#f2b544;font-size:24px;letter-spacing:4px">★★★★★</div><p style="margin:8px 0 4px;font-size:18px"><strong>4,8/5 en Google</strong></p><p style="margin:0 0 14px;color:#777;font-size:13px">La confianza de nuestros clientes</p><a class="btn" href="https://share.google/pgHWG2Isrc7W0f7TT" target="_blank" rel="noopener">Ver opiniones en Google ↗</a></div></section>
+</main>
+<footer><div class="wrap footer-row"><span>TOSSI PROPIEDADES</span><span>ALMAGRO · BUENOS AIRES · CPI 6818</span></div></footer>
+<a href="https://wa.me/541159727725" target="_blank" rel="noopener" aria-label="Consultar por WhatsApp" style="position:fixed;right:22px;bottom:22px;z-index:20;background:#25D366;color:#fff;padding:14px 18px;border-radius:30px;font-size:13px;font-weight:bold;box-shadow:0 4px 16px #0003">Consultar por WhatsApp</a>
+</body></html>
