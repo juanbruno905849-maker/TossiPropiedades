@@ -40,7 +40,12 @@ function extraerFicha(html) {
 
 module.exports = async (req, res) => {
   try {
-    const respuesta = await fetch(LISTADO);
+   const respuesta = await fetch(LISTADO, {
+  headers: {
+    "User-Agent": "Mozilla/5.0",
+    "Accept": "text/html"
+  }
+});
     if (!respuesta.ok) throw new Error("No se pudo consultar KiteProp");
 
     const html = await respuesta.text();
