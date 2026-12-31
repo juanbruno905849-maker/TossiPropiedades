@@ -13,11 +13,9 @@ module.exports = async (req, res) => {
 
     res.status(200).json({
       estado: respuesta.status,
-      acceso: respuesta.ok,
+      funciona: respuesta.ok,
       caracteres: html.length,
-      contieneFicha: html.includes("RealEstateListing"),
-      contieneFotos: html.includes("static.kiteprop.com"),
-      titulo: html.match(/<title[^>]*>(.*?)<\/title>/i)?.[1] || "No encontrado"
+      contenido: html.slice(0, 300)
     });
 
   } catch (error) {
